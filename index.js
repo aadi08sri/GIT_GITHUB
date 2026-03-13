@@ -7,3 +7,8 @@ function f(a,b)
 {
     return a+c;
 }
+
+function add_feature()
+{
+    console.log("this is new feature");
+}
