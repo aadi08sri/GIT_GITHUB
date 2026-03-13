@@ -11,4 +11,5 @@ function f(a,b)
 function add_feature()
 {
     console.log("this is new feature");
+    console.log("this is new feature 2");
 }
