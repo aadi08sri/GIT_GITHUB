@@ -5,5 +5,5 @@ console.log("Sum "+(a+b));
 
 function f(a,b)
 {
-    return a+b;
+    return a+c;
 }
